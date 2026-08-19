@@ -2,7 +2,7 @@ export const portfolioData = {
     personal: {
         name: "Mostafa Ehab",
         title: "Software Engineer - Backend Specialist",
-        email: "me@mostafaehab.site",
+        email: "contact@mostafaehab.site",
         phone: "+201146260031",
         location: "Cairo, Egypt",
         github: "github.com/mostafaehab96",
